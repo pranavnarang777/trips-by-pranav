@@ -11,8 +11,7 @@ A concept site plus two sample trips. Plain HTML, CSS and JavaScript, with no bu
 
 ## Before you share it
 
-1. Open `assets/site.js` and replace `YOUR_NUMBER_HERE` with your WhatsApp number: country code first, digits only, e.g. `32470123456`. The number will be visible to anyone who opens the site.
-2. Check the places marked "Check…" on the trip pages.
+Check the places marked "Check…" on the trip pages.
 
 ## Preview on your computer
 
@@ -41,9 +40,9 @@ To update it later:
 
 ## If the address changes
 
-WhatsApp previews need full addresses. If you rename the repository, use Vercel or add a domain, replace `https://pranavnarang777.github.io/trips-by-pranav/` in the `og:url` and `og:image` tags of all three HTML files.
+Link previews in chat apps need full addresses. If you rename the repository, use Vercel or add a domain, replace `https://pranavnarang777.github.io/trips-by-pranav/` in the `og:url` and `og:image` tags of all three HTML files.
 
-WhatsApp remembers old previews. To force a new one while testing, add `?v=2` to the link.
+Chat apps remember old previews. To force a new one while testing, add `?v=2` to the link.
 
 ## Search engines
 
